@@ -38,7 +38,27 @@ Auseum now runs my real, day-to-day business. I also use a team of **Grok Bot** 
 
 ## Screenshots
 
-Screenshots coming soon.
+> All data shown in these screenshots is example data. / 以下截图中的数据均为示例数据。
+
+**Session overview: today's and registered group-join sessions at a glance. / 场次概览：今日场次和已登记场次一目了然。**
+
+<img src="screenshots/01-walk-session-overview.png" alt="Session overview: today's and registered group-join sessions at a glance." width="100%">
+
+**Session detail: a group-join session with its guest groups from different tour operators. / 散拼场次详情：一场散拼里来自不同组团社的各组客人。**
+
+<img src="screenshots/02-walk-session-detail.png" alt="Session detail: a group-join session with its guest groups from different tour operators." width="100%">
+
+**Ticket management: museum ticket records and allocation to sessions. / 门票管理：博物馆门票记录与分配到场次。**
+
+<img src="screenshots/03-ticket-management.png" alt="Ticket management: museum ticket records and allocation to sessions." width="100%">
+
+**Statistics and settlement (amounts masked). / 统计结算（金额已遮盖）。**
+
+<img src="screenshots/04-stats-settlement.png" alt="Statistics and settlement (amounts masked)." width="100%">
+
+**Mobile guide check-in (QR scan). / 讲解员手机端扫码签到。**
+
+<img src="screenshots/05-mobile-guide-checkin.png" alt="Mobile guide check-in" width="300">
 
 ---
 
@@ -80,4 +100,24 @@ Auseum 把这些日常工作集中到一个系统里：
 
 ### 截图
 
-截图即将添加。
+> 以下截图中的数据均为示例数据。 / All data shown in these screenshots is example data.
+
+**Session overview: today's and registered group-join sessions at a glance. / 场次概览：今日场次和已登记场次一目了然。**
+
+<img src="screenshots/01-walk-session-overview.png" alt="Session overview: today's and registered group-join sessions at a glance." width="100%">
+
+**Session detail: a group-join session with its guest groups from different tour operators. / 散拼场次详情：一场散拼里来自不同组团社的各组客人。**
+
+<img src="screenshots/02-walk-session-detail.png" alt="Session detail: a group-join session with its guest groups from different tour operators." width="100%">
+
+**Ticket management: museum ticket records and allocation to sessions. / 门票管理：博物馆门票记录与分配到场次。**
+
+<img src="screenshots/03-ticket-management.png" alt="Ticket management: museum ticket records and allocation to sessions." width="100%">
+
+**Statistics and settlement (amounts masked). / 统计结算（金额已遮盖）。**
+
+<img src="screenshots/04-stats-settlement.png" alt="Statistics and settlement (amounts masked)." width="100%">
+
+**Mobile guide check-in (QR scan). / 讲解员手机端扫码签到。**
+
+<img src="screenshots/05-mobile-guide-checkin.png" alt="Mobile guide check-in" width="300">
